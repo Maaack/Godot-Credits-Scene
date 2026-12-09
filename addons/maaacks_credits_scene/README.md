@@ -7,7 +7,7 @@
 
 This credits scene scrolls text that is read from an attribution file in a markdown (`.md`) format.
 
-For *Godot 4.7* (4.3+ compatible)
+For *Godot 4.8* (4.3+ compatible)
 
 [Example on itch.io](https://maaack.itch.io/godot-game-template) of *[Maaack's Game Template](https://github.com/Maaack/Godot-Game-Template)*, which includes additional features.
 
